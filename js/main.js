@@ -6,15 +6,19 @@ new Typed("#typing", {
 
     strings: [
 
-        "Programmer",
+        "STEPA",
 
-        "Network Engineer",
+        "STM NEPER",
 
-        "Frontend Developer",
+        "PENDAKI",
 
-        "Content Creator",
+        "CONTENT CREATOR",
 
-        "Cyber Security Enthusiast"
+        "TIM SAR",
+
+        "GAMER",
+
+        "PECINTA ALAM",
 
     ],
 
