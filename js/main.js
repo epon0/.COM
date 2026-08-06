@@ -176,23 +176,37 @@ particlesJS("particles-js",{
 // DARK MODE
 // ===========================
 
-const darkBtn = document.getElementById("dark-btn");
+// ===============================
+// DARK MODE
+// ===============================
 
-darkBtn.onclick = ()=>{
+const darkButton = document.getElementById("darkMode");
 
-document.body.classList.toggle("light");
-
-if(document.body.classList.contains("light")){
-
-darkBtn.innerHTML='<i class="fa-solid fa-sun"></i>';
-
-}else{
-
-darkBtn.innerHTML='<i class="fa-solid fa-moon"></i>';
-
+// Cek tema yang tersimpan
+if (localStorage.getItem("theme") === "light") {
+    document.body.classList.add("light-mode");
+    darkButton.innerHTML = "🌙 Dark Mode";
+} else {
+    darkButton.innerHTML = "☀️ Light Mode";
 }
 
-}
+darkButton.addEventListener("click", () => {
+
+    document.body.classList.toggle("light-mode");
+
+    if (document.body.classList.contains("light-mode")) {
+
+        localStorage.setItem("theme", "light");
+        darkButton.innerHTML = "🌙 Dark Mode";
+
+    } else {
+
+        localStorage.setItem("theme", "dark");
+        darkButton.innerHTML = "☀️ Light Mode";
+
+    }
+
+});
 
 
 
