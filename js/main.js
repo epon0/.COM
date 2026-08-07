@@ -394,3 +394,39 @@ setTimeout(()=>{
 console.log("Selamat datang di Portfolio Julyan Caesar 🚀");
 
 },1000);
+
+const themeBtn = document.getElementById("darkMode");
+
+const savedTheme = localStorage.getItem("theme");
+
+if(savedTheme === "light"){
+
+    document.body.classList.add("light-mode");
+    themeBtn.innerHTML = "🌙";
+
+}else{
+
+    themeBtn.innerHTML = "☀️";
+
+}
+
+
+themeBtn.addEventListener("click", () => {
+
+    document.body.classList.toggle("light-mode");
+
+    if(document.body.classList.contains("light-mode")){
+
+        localStorage.setItem("theme","light");
+
+        themeBtn.innerHTML = "🌙";
+
+    }else{
+
+        localStorage.setItem("theme","dark");
+
+        themeBtn.innerHTML = "☀️";
+
+    }
+
+});
