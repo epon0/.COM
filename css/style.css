@@ -850,88 +850,156 @@ section{
 
 }
 
+/* =====================================
+   THEME SYSTEM
+===================================== */
 
+/* Animasi perpindahan tema */
+
+body,
+nav,
+section,
+.card,
+.skill-item,
+.gallery-item,
+.contact-card,
+button,
 
 /* ===============================
-   DARK MODE
+   THEME BUTTON
 ================================ */
 
+.theme-btn{
 
-body.dark{
+    width:50px;
+    height:50px;
 
-    background:#f8fafc;
+    display:flex;
+    justify-content:center;
+    align-items:center;
 
-    color:#111827;
+    border:none;
+    border-radius:50%;
 
-}
+    background:#38bdf8;
+    color:white;
 
+    cursor:pointer;
 
-body.dark nav{
+    font-size:22px;
 
-    background:rgba(255,255,255,0.7);
+    transition:.3s;
 
-}
-
-
-
-body.dark nav a{
-
-    color:#111827;
-
-}
-
-
-
-body.dark .card{
-
-    background:rgba(0,0,0,0.08);
+    box-shadow:0 0 15px rgba(56,189,248,.5);
 
 }
 
+.theme-btn:hover{
 
+    transform:rotate(180deg) scale(1.05);
 
-body.dark button{
+    box-shadow:0 0 25px rgba(56,189,248,.8);
 
-    background:#111827;
+}
+a,
+h1,
+h2,
+h3,
+p,
+footer{
+
+    transition:
+    background .35s ease,
+    color .35s ease,
+    border-color .35s ease,
+    box-shadow .35s ease;
+
+}
+
+/* ================= DARK (DEFAULT) ================= */
+
+body{
+
+    background:#020617;
+    color:#f8fafc;
+
+}
+
+nav{
+
+    background:rgba(2,6,23,.75);
+    backdrop-filter:blur(15px);
+
+}
+
+nav a{
 
     color:white;
 
 }
 
-/* ===============================
-   LIGHT MODE
-================================ */
+.section-title{
+
+    color:#38bdf8;
+    text-shadow:0 0 15px #38bdf8;
+
+}
+
+/* ================= LIGHT ================= */
 
 body.light-mode{
 
-    background:#f4f8fc;
-    color:#1e293b;
-    transition:.4s;
+    background:#f8fafc;
+    color:#0f172a;
 
 }
 
 body.light-mode nav{
 
     background:rgba(255,255,255,.85);
-    backdrop-filter:blur(15px);
+
+    border-bottom:1px solid #dbeafe;
 
 }
 
-body.light-mode nav a,
-body.light-mode .logo{
+body.light-mode nav a{
 
     color:#0f172a;
 
 }
 
-body.light-mode .card,
+body.light-mode .logo{
+
+    color:#0284c7;
+
+}
+
+body.light-mode .section-title{
+
+    color:#0284c7;
+
+    text-shadow:none;
+
+}
+
 body.light-mode .skill-item,
 body.light-mode .gallery-item,
-body.light-mode .contact-card{
+body.light-mode .contact-card,
+body.light-mode .card{
 
     background:white;
-    border:1px solid #cbd5e1;
-    box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+    border:1px solid #dbeafe;
+
+    box-shadow:
+    0 10px 25px rgba(0,0,0,.08);
+
+}
+
+body.light-mode .skill-item h3,
+body.light-mode .contact-card h3{
+
+    color:#0284c7;
 
 }
 
@@ -941,53 +1009,27 @@ body.light-mode p{
 
 }
 
-body.light-mode h1,
-body.light-mode h2,
-body.light-mode h3{
-
-    color:#0f172a;
-
-}
-
-body.light-mode .section-title{
-
-    color:#0284c7;
-    text-shadow:none;
-
-}
-
 body.light-mode .skill-bar{
 
     background:#dbeafe;
 
 }
 
-body.light-mode .skill-progress{
-
-    background:linear-gradient(90deg,#0284c7,#38bdf8);
-    color:white;
-
-}
-
 body.light-mode footer{
 
     background:#e2e8f0;
+
     color:#0f172a;
 
 }
 
-body.light-mode button{
+body.light-mode #particles{
 
-    background:#0284c7;
-    color:white;
-
-}
-
-body.light-mode button:hover{
-
-    background:#0369a1;
+    opacity:.3;
 
 }
+
+
 
 /* ===============================
    PROFIL
