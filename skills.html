@@ -2,208 +2,110 @@
 <html lang="id">
 
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skills | Julyan Caesar</title>
 
-<meta charset="UTF-8">
-
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Tentang Saya | Julyan Caesar</title>
-
-<link rel="stylesheet" href="css/style.css">
-
-<link rel="stylesheet"
-href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
-
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
-
-<header>
-
-<nav>
-
-<div class="logo">
-
-<i class="fa-solid fa-code"></i>
-
-<span>Julyan</span>
-
-</div>
-
-<ul>
-
-<li><a href="index.html">Home</a></li>
-
-<li><a href="about.html" class="active">About</a></li>
-
-<li><a href="skills.html">Skills</a></li>
-
-<li><a href="gallery.html">Gallery</a></li>
-
-<li><a href="contact.html">Contact</a></li>
-
-</ul>
-
-</nav>
-
-</header>
-
-<!-- ===============================
-     SKILL SECTION
-================================ -->
-
-<section id="skill">
-
-    <h2 class="section-title">
-        My Skills
-    </h2>
-
-
-    <div class="skill-box">
-
-
-        <div class="skill-item">
-
-            <div class="skill-icon">
-                🖥️
+    <!-- Navbar -->
+    <header>
+        <nav>
+            <div class="logo">
+                <i class="fa-solid fa-code"></i>
+                <span>Julyan</span>
             </div>
 
-            <h3>Editor</h3>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="skills.html" class="active">Skills</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
 
-            <p>
-                Mampu melakukan editing foto,
-                video, dan mengolah konten digital.
-            </p>
+            <button id="darkMode" class="theme-btn" type="button" aria-label="Ganti tema">
+                ☀️
+            </button>
+        </nav>
+    </header>
 
-            <div class="skill-bar">
-                <div class="skill-progress editor">
-                    85%
+    <!-- Skill Section -->
+    <section id="skill">
+        <h2 class="section-title">My Skills</h2>
+
+        <div class="skill-box">
+            <div class="skill-item hidden">
+                <div class="skill-icon">🖥️</div>
+                <h3>Editor</h3>
+                <p>Mampu melakukan editing foto, video, dan mengolah konten digital.</p>
+                <div class="skill-bar">
+                    <div class="skill-progress editor">85%</div>
                 </div>
             </div>
 
-        </div>
-
-
-
-
-        <div class="skill-item">
-
-            <div class="skill-icon">
-                ⚙️
-            </div>
-
-            <h3>Administrator</h3>
-
-            <p>
-                Mengelola sistem, administrasi data,
-                dan pengaturan kegiatan.
-            </p>
-
-            <div class="skill-bar">
-                <div class="skill-progress admin">
-                    80%
+            <div class="skill-item hidden">
+                <div class="skill-icon">⚙️</div>
+                <h3>Administrator</h3>
+                <p>Mengelola sistem, administrasi data, dan pengaturan kegiatan.</p>
+                <div class="skill-bar">
+                    <div class="skill-progress admin">80%</div>
                 </div>
             </div>
 
-        </div>
-
-
-
-
-        <div class="skill-item">
-
-            <div class="skill-icon">
-                🧭
-            </div>
-
-            <h3>Navigasi Darat</h3>
-
-            <p>
-                Memahami penggunaan kompas,
-                peta, dan orientasi medan.
-            </p>
-
-            <div class="skill-bar">
-                <div class="skill-progress navigasi">
-                    85%
+            <div class="skill-item hidden">
+                <div class="skill-icon">🧭</div>
+                <h3>Navigasi Darat</h3>
+                <p>Memahami penggunaan kompas, peta, dan orientasi medan.</p>
+                <div class="skill-bar">
+                    <div class="skill-progress navigasi">85%</div>
                 </div>
             </div>
 
-        </div>
-
-
-
-
-        <div class="skill-item">
-
-            <div class="skill-icon">
-                🏕️
-            </div>
-
-            <h3>Survival</h3>
-
-            <p>
-                Memahami teknik bertahan hidup,
-                manajemen alam, dan perbekalan.
-            </p>
-
-            <div class="skill-bar">
-                <div class="skill-progress survival">
-                    80%
+            <div class="skill-item hidden">
+                <div class="skill-icon">🏕️</div>
+                <h3>Survival</h3>
+                <p>Memahami teknik bertahan hidup, manajemen alam, dan perbekalan.</p>
+                <div class="skill-bar">
+                    <div class="skill-progress survival">80%</div>
                 </div>
             </div>
 
-        </div>
-
-
-
-
-        <div class="skill-item">
-
-            <div class="skill-icon">
-                ⛑️
-            </div>
-
-            <h3>PPGD</h3>
-
-            <p>
-                Memahami pertolongan pertama
-                pada kondisi darurat.
-            </p>
-
-            <div class="skill-bar">
-                <div class="skill-progress ppgd">
-                    75%
+            <div class="skill-item hidden">
+                <div class="skill-icon">⛑️</div>
+                <h3>PPGD</h3>
+                <p>Memahami pertolongan pertama pada kondisi darurat.</p>
+                <div class="skill-bar">
+                    <div class="skill-progress ppgd">75%</div>
                 </div>
             </div>
 
-        </div>
-
-
-
-
-        <div class="skill-item">
-
-            <div class="skill-icon">
-                🧗
-            </div>
-
-            <h3>Rappeling</h3>
-
-            <p>
-                Memahami teknik dasar turun tebing
-                menggunakan tali.
-            </p>
-
-            <div class="skill-bar">
-                <div class="skill-progress rappeling">
-                    80%
+            <div class="skill-item hidden">
+                <div class="skill-icon">🧗</div>
+                <h3>Rappeling</h3>
+                <p>Memahami teknik dasar turun tebing menggunakan tali.</p>
+                <div class="skill-bar">
+                    <div class="skill-progress rappeling">80%</div>
                 </div>
             </div>
-
         </div>
+    </section>
 
+    <!-- Back to Top -->
+    <button id="topBtn" type="button" aria-label="Kembali ke atas">↑</button>
 
-    </div>
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Julyan Caesar. All Rights Reserved.</p>
+    </footer>
 
-</section>
+    <script src="js/main.js"></script>
+</body>
+
+</html>

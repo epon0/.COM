@@ -2,133 +2,83 @@
 <html lang="id">
 
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Julyan Caesar</title>
 
-<meta charset="UTF-8">
-
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Tentang Saya | Julyan Caesar</title>
-
-<link rel="stylesheet" href="css/style.css">
-
-<link rel="stylesheet"
-href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
-
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
-
-<header>
-
-<nav>
-
-<div class="logo">
-
-<i class="fa-solid fa-code"></i>
-
-<span>Julyan</span>
-
-</div>
-
-<ul>
-
-<li><a href="index.html">Home</a></li>
-
-<li><a href="about.html" class="active">About</a></li>
-
-<li><a href="skills.html">Skills</a></li>
-
-<li><a href="gallery.html">Gallery</a></li>
-
-<li><a href="contact.html">Contact</a></li>
-
-</ul>
-
-</nav>
-
-</header>
-
-<!-- ===============================
-     CONTACT SECTION
-================================ -->
-
-<section id="contact">
-
-    <h2 class="section-title">
-        Contact Me
-    </h2>
-
-
-    <div class="contact-box">
-
-
-        <div class="contact-card">
-
-            <div class="contact-icon">
-                📱
+    <!-- Navbar -->
+    <header>
+        <nav>
+            <div class="logo">
+                <i class="fa-solid fa-code"></i>
+                <span>Julyan</span>
             </div>
 
-            <h3>
-                WhatsApp
-            </h3>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="skills.html">Skills</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
 
-            <p>
-                Hubungi saya melalui WhatsApp
-            </p>
+            <button id="darkMode" class="theme-btn" type="button" aria-label="Ganti tema">
+                ☀️
+            </button>
+        </nav>
+    </header>
 
-            <a href="https://wa.me/62882001369811" target="_blank">
-                Chat Sekarang
-            </a>
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2 class="section-title">Contact Me</h2>
 
-        </div>
-
-
-
-
-        <div class="contact-card">
-
-            <div class="contact-icon">
-                📧
+        <div class="contact-box">
+            <div class="contact-card hidden">
+                <div class="contact-icon">📱</div>
+                <h3>WhatsApp</h3>
+                <p>Hubungi saya melalui WhatsApp</p>
+                <a href="https://wa.me/62882001369811" target="_blank" rel="noopener noreferrer">
+                    Chat Sekarang
+                </a>
             </div>
 
-            <h3>
-                Email
-            </h3>
-
-            <p>
-                Kirim pesan melalui email
-            </p>
-
-            <a href="julyangaming02072010@gmail.com">
-                Kirim Email
-            </a>
-
-        </div>
-
-
-
-
-        <div class="contact-card">
-
-            <div class="contact-icon">
-                📸
+            <div class="contact-card hidden">
+                <div class="contact-icon">📧</div>
+                <h3>Email</h3>
+                <p>Kirim pesan melalui email</p>
+                <a href="mailto:julyangaming02072010@gmail.com">
+                    Kirim Email
+                </a>
             </div>
 
-            <h3>
-                Instagram
-            </h3>
-
-            <p>
-                Follow akun Instagram saya
-            </p>
-
-            <a href="@ponnzlla" target="_blank">
-                Instagram
-            </a>
-
+            <div class="contact-card hidden">
+                <div class="contact-icon">📸</div>
+                <h3>Instagram</h3>
+                <p>Follow akun Instagram saya</p>
+                <a href="https://instagram.com/ponnzlla" target="_blank" rel="noopener noreferrer">
+                    Instagram
+                </a>
+            </div>
         </div>
+    </section>
 
+    <!-- Back to Top -->
+    <button id="topBtn" type="button" aria-label="Kembali ke atas">↑</button>
 
-    </div>
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Julyan Caesar. All Rights Reserved.</p>
+    </footer>
 
-</section>
+    <script src="js/main.js"></script>
+</body>
+
+</html>

@@ -2,196 +2,113 @@
 <html lang="id">
 
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tentang Saya | Julyan Caesar</title>
 
-<meta charset="UTF-8">
-
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Tentang Saya | Julyan Caesar</title>
-
-<link rel="stylesheet" href="css/style.css">
-
-<link rel="stylesheet"
-href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
-
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
-
-<header>
-
-<nav>
-
-<div class="logo">
-
-<i class="fa-solid fa-code"></i>
-
-<span>Julyan</span>
-
-</div>
-
-<ul>
-
-<li><a href="index.html">Home</a></li>
-
-<li><a href="about.html" class="active">About</a></li>
-
-<li><a href="skills.html">Skills</a></li>
-
-<li><a href="gallery.html">Gallery</a></li>
-
-<li><a href="contact.html">Contact</a></li>
-
-</ul>
-
-</nav>
-
-</header>
-
-
-
-<section class="about">
-
-<div class="about-img">
-
-<img src="unnamed.jpg">
-
-</div>
-
-
-
-<div class="about-text">
-
-<h1>Tentang Saya</h1>
-
-<p>
-
-Halo, saya <b>Julyan Caesar</b>.
-
-Saya merupakan siswa jurusan
-
-Teknik Jaringan Komputer dan Telekomunikasi
-
-yang memiliki minat pada dunia teknologi,
-
-pemrograman, jaringan komputer,
-
-desain grafis, serta pembuatan website.
-
-</p>
-
-<div class="info-box">
-
-<div>
-
-<h3>Nama</h3>
-
-<p>Julyan Caesar</p>
-
-</div>
-
-<div>
-
-<h3>Kelas</h3>
-
-<p>XI-TKJ 2</p>
-
-</div>
-
-<div>
-
-<h3>Hobi</h3>
-
-<p>Editing, Hiking</p>
-
-</div>
-
-<div>
-
-<h3>Cita-cita</h3>
-
-<p>Menjadi Tour Guide Gunung </p>
-
-</div>
-
-</div>
-
-</div>
-
-</section>
-
-
-
-<section class="timeline">
-
-<h2>Perjalanan Saya</h2>
-
-<div class="line">
-
-<div class="item">
-
-<span>2016</span>
-
-<h3>Masuk Di SDN Silih Asuh 2</h3>
-
-<p>
-
-Mulai Belajar Di Sekolah Dasar.
-
-</p>
-
-</div>
-
-
-
-<div class="item">
-
-<span>2022</span>
-
-<h3>Masuk Di SMPN 15 Kota Cirebon</h3>
-
-<p>
-
-Mulai Belajar Di SMP.
-
-</p>
-
-</div>
-
-
-
-<div class="item">
-
-<span>2025</span>
-
-<h3>Masuk Di SMKN 1 Cirebon</h3>
-
-<p>
-
-Mulai Belajar Di SMK.
-
-</p>
-
-</div>
-
-</div>
-
-</section>
-
-
-
-<footer>
-
-<p>
-
-© 2026 Julyan Caesar
-
-</p>
-
-</footer>
-
-<script src="js/main.js"></script>
-
+    <!-- Navbar -->
+    <header>
+        <nav>
+            <div class="logo">
+                <i class="fa-solid fa-code"></i>
+                <span>Julyan</span>
+            </div>
+
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html" class="active">About</a></li>
+                <li><a href="skills.html">Skills</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+            <button id="darkMode" class="theme-btn" type="button" aria-label="Ganti tema">
+                ☀️
+            </button>
+        </nav>
+    </header>
+
+    <!-- About Section -->
+    <section class="about">
+        <div class="about-img">
+            <img src="unnamed.jpg" alt="Foto profil Julyan Caesar">
+        </div>
+
+        <div class="about-text">
+            <h1>Tentang Saya</h1>
+            <p>
+                Halo, saya <strong>Julyan Caesar</strong>.
+                Saya merupakan siswa jurusan Teknik Jaringan Komputer dan Telekomunikasi
+                yang memiliki minat pada dunia teknologi, pemrograman, jaringan komputer,
+                desain grafis, serta pembuatan website.
+            </p>
+
+            <div class="info-box">
+                <div>
+                    <h3>Nama</h3>
+                    <p>Julyan Caesar</p>
+                </div>
+
+                <div>
+                    <h3>Kelas</h3>
+                    <p>XI-TKJ 2</p>
+                </div>
+
+                <div>
+                    <h3>Hobi</h3>
+                    <p>Editing, Hiking</p>
+                </div>
+
+                <div>
+                    <h3>Cita-cita</h3>
+                    <p>Menjadi Tour Guide Gunung</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Timeline Section -->
+    <section class="timeline">
+        <h2>Perjalanan Saya</h2>
+
+        <div class="line">
+            <div class="item hidden">
+                <span>2016</span>
+                <h3>Masuk di SDN Silih Asuh 2</h3>
+                <p>Mulai belajar di Sekolah Dasar.</p>
+            </div>
+
+            <div class="item hidden">
+                <span>2022</span>
+                <h3>Masuk di SMPN 15 Kota Cirebon</h3>
+                <p>Mulai belajar di SMP.</p>
+            </div>
+
+            <div class="item hidden">
+                <span>2025</span>
+                <h3>Masuk di SMKN 1 Cirebon</h3>
+                <p>Mulai belajar di SMK.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Back to Top -->
+    <button id="topBtn" type="button" aria-label="Kembali ke atas">↑</button>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Julyan Caesar. All Rights Reserved.</p>
+    </footer>
+
+    <script src="js/main.js"></script>
 </body>
 
 </html>

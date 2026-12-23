@@ -2,117 +2,88 @@
 <html lang="id">
 
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery | Julyan Caesar</title>
 
-<meta charset="UTF-8">
-
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Tentang Saya | Julyan Caesar</title>
-
-<link rel="stylesheet" href="css/style.css">
-
-<link rel="stylesheet"
-href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
-
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
-
-<header>
-
-<nav>
-
-<div class="logo">
-
-<i class="fa-solid fa-code"></i>
-
-<span>Julyan</span>
-
-</div>
-
-<ul>
-
-<li><a href="index.html">Home</a></li>
-
-<li><a href="about.html" class="active">About</a></li>
-
-<li><a href="skills.html">Skills</a></li>
-
-<li><a href="gallery.html">Gallery</a></li>
-
-<li><a href="contact.html">Contact</a></li>
-
-</ul>
-
-</nav>
-
-</header>
-
-<!-- ===============================
-     GALLERY SECTION
-================================ -->
-
-<section id="gallery">
-
-    <h2 class="section-title">
-        My Activity
-    </h2>
-
-
-    <div class="gallery-box">
-
-
-        <div class="gallery-item">
-
-            <img src="assets/foto.jpg" alt="Dokumentasi Ciremai">
-
-            <div class="gallery-overlay">
-                <h3>Kegiatan 1</h3>
-                <p>Dokumentasi Kegiatan Tadabur Alam Stepa</p>
+    <!-- Navbar -->
+    <header>
+        <nav>
+            <div class="logo">
+                <i class="fa-solid fa-code"></i>
+                <span>Julyan</span>
             </div>
 
-        </div>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="skills.html">Skills</a></li>
+                <li><a href="gallery.html" class="active">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
 
+            <button id="darkMode" class="theme-btn" type="button" aria-label="Ganti tema">
+                ☀️
+            </button>
+        </nav>
+    </header>
 
+    <!-- Gallery Section -->
+    <section id="gallery">
+        <h2 class="section-title">My Activity</h2>
 
-        <div class="gallery-item">
-
-            <img src="assets/foto1.jpg" alt="Dokumentasi Ciremai">
-
-            <div class="gallery-overlay">
-                <h3>Kegiatan 2</h3>
-                <p>Dokumentasi Kegiatan Pengesahan</p>
+        <div class="gallery-box">
+            <div class="gallery-item hidden">
+                <img src="assets/foto.jpg" alt="Dokumentasi Kegiatan Tadabur Alam Stepa">
+                <div class="gallery-overlay">
+                    <h3>Kegiatan 1</h3>
+                    <p>Dokumentasi Kegiatan Tadabur Alam Stepa</p>
+                </div>
             </div>
 
-        </div>
-
-
-
-        <div class="gallery-item">
-
-            <img src="assets/foto3.jpg" alt="Dokumentasi Ciremai">
-
-            <div class="gallery-overlay">
-                <h3>Kegiatan 3</h3>
-                <p>Dokumentasi Kegiatan Diklatsar</p>
+            <div class="gallery-item hidden">
+                <img src="assets/foto1.jpg" alt="Dokumentasi Kegiatan Pengesahan">
+                <div class="gallery-overlay">
+                    <h3>Kegiatan 2</h3>
+                    <p>Dokumentasi Kegiatan Pengesahan</p>
+                </div>
             </div>
 
-        </div>
-
-
-
-        <div class="gallery-item">
-
-            <img src="assets/foto4.jpg" alt="hahhaa">
-
-            <div class="gallery-overlay">
-                <h3>Kegiatan 4</h3>
-                <p>Dokumentasi Kegiatan Pengembaraan</p>
+            <div class="gallery-item hidden">
+                <img src="assets/foto3.jpg" alt="Dokumentasi Kegiatan Diklatsar">
+                <div class="gallery-overlay">
+                    <h3>Kegiatan 3</h3>
+                    <p>Dokumentasi Kegiatan Diklatsar</p>
+                </div>
             </div>
 
+            <div class="gallery-item hidden">
+                <img src="assets/foto4.jpg" alt="Dokumentasi Kegiatan Pengembaraan">
+                <div class="gallery-overlay">
+                    <h3>Kegiatan 4</h3>
+                    <p>Dokumentasi Kegiatan Pengembaraan</p>
+                </div>
+            </div>
         </div>
+    </section>
 
+    <!-- Back to Top -->
+    <button id="topBtn" type="button" aria-label="Kembali ke atas">↑</button>
 
-    </div>
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Julyan Caesar. All Rights Reserved.</p>
+    </footer>
 
-</section>
+    <script src="js/main.js"></script>
+</body>
+
+</html>
